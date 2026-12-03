@@ -1,0 +1,23 @@
+uuid: 41dadb53-86b8-4968-9f3f-9f1fc7a38d55
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.oficina
+  module:
+    - node
+id: patron_para_oficinas
+label: 'Patrón para oficinas'
+type: 'canonical_entities:node'
+pattern: '/oficina/[node:title]'
+selection_criteria:
+  23dd1868-4807-49f9-887c-9b954d7d84ae:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      oficina: oficina
+selection_logic: and
+weight: -5
+relationships: {  }

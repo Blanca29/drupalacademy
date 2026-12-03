@@ -1,0 +1,20 @@
+uuid: 645c8712-1297-4199-b8ba-be6e6a5fff44
+langcode: es
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_valor
+field_name: field_valor
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

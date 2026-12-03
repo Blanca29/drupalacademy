@@ -1,0 +1,17 @@
+uuid: bc44bae4-c136-449b-82cd-27c277ea2306
+langcode: en
+status: true
+dependencies: {  }
+name: Simple
+format: simple
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<br> <p> <h2> <h3> <h4> <h5> <h6> <strong> <em> <u> <s> <ul type> <ol type reversed start> <li>'
+      filter_html_help: true
+      filter_html_nofollow: false

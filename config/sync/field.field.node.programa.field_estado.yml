@@ -1,0 +1,29 @@
+uuid: c7369d0d-03bb-4b2c-a1f1-8982159a011f
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_estado
+    - node.type.programa
+    - taxonomy.vocabulary.estados_de_programa
+id: node.programa.field_estado
+field_name: field_estado
+entity_type: node
+bundle: programa
+label: Estado
+description: 'Selecciona la fase o situación actual en la que se encuentra el programa.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:filter_existing_terms'
+  handler_settings:
+    target_bundles:
+      estados_de_programa: estados_de_programa
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

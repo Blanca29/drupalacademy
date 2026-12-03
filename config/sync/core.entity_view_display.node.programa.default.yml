@@ -1,0 +1,98 @@
+uuid: 86a1cc50-16f9-4105-8d7f-f04bf8aefeca
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.programa.field_descripcion
+    - field.field.node.programa.field_estado
+    - field.field.node.programa.field_evolucion
+    - field.field.node.programa.field_fecha_fin
+    - field.field.node.programa.field_fecha_inicio
+    - field.field.node.programa.field_proyecto_al_que_pertenece
+    - node.type.programa
+  module:
+    - datetime
+    - entity_reference_revisions
+    - field_group
+    - text
+    - user
+third_party_settings:
+  field_group:
+    group_ficha_tecnica:
+      children:
+        - field_fecha_inicio
+        - field_fecha_fin
+        - field_estado
+      label: 'Ficha técnica'
+      parent_name: ''
+      region: content
+      weight: 4
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        label_as_html: false
+        description: ''
+id: node.programa.default
+targetEntityType: node
+bundle: programa
+mode: default
+content:
+  field_descripcion:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_estado:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_evolucion:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_fecha_fin:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: olivero_medium
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_fecha_inicio:
+    type: datetime_default
+    label: inline
+    settings:
+      timezone_override: ''
+      format_type: olivero_medium
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_proyecto_al_que_pertenece:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

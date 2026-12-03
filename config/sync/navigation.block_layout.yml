@@ -1,6 +1,6 @@
 _core:
   default_config_hash: P5Y3iMx85NwT445BpYIe9fME9nXDF1AXmOJ_QmTnF34
-langcode: en
+langcode: es
 sections:
   -
     layout_id: navigation_layout

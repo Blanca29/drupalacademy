@@ -1,0 +1,21 @@
+uuid: 7b540197-7b98-4a54-af14-708657405ffc
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_inicio
+    - node.type.proyecto
+  module:
+    - datetime
+id: node.proyecto.field_fecha_inicio
+field_name: field_fecha_inicio
+entity_type: node
+bundle: proyecto
+label: 'Fecha inicio'
+description: 'Indica la fecha prevista o real de comienzo del proyecto.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

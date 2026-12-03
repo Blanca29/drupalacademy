@@ -1,0 +1,31 @@
+uuid: 8f740191-09b6-4d7c-8fd6-7010a6b52ed3
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_evolucion
+    - node.type.programa
+    - paragraphs.paragraphs_type.evolucion
+  module:
+    - entity_reference_revisions
+id: node.programa.field_evolucion
+field_name: field_evolucion
+entity_type: node
+bundle: programa
+label: Evolución
+description: 'Añade uno o varios hitos de seguimiento indicando la fecha y el valor numérico alcanzado por el programa.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      evolucion: evolucion
+    negate: 0
+    target_bundles_drag_drop:
+      evolucion:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

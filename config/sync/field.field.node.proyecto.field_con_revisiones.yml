@@ -1,0 +1,21 @@
+uuid: 948ea627-245c-43a1-b957-c5b03d038481
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_con_revisiones
+    - node.type.proyecto
+id: node.proyecto.field_con_revisiones
+field_name: field_con_revisiones
+entity_type: node
+bundle: proyecto
+label: 'Con revisiones'
+description: 'Marca esta opción si el proyecto ha pasado o requiere auditorías o revisiones periódicas.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Sí
+  off_label: 'No'
+field_type: boolean

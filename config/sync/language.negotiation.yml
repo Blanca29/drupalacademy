@@ -1,0 +1,9 @@
+url:
+  source: path_prefix
+  prefixes:
+    es: es
+    en-gb: en
+  domains:
+    es: ''
+    en-gb: ''
+selected_langcode: site_default

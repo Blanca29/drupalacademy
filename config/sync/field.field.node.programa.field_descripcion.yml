@@ -1,0 +1,22 @@
+uuid: a0babf43-78c2-41cf-ac88-d6794b83b950
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_descripcion
+    - node.type.programa
+  module:
+    - text
+id: node.programa.field_descripcion
+field_name: field_descripcion
+entity_type: node
+bundle: programa
+label: Descripción
+description: 'Resume los objetivos, líneas de actuación y alcance del programa.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long
